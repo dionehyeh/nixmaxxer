@@ -3,8 +3,11 @@
     enable = true;
     enableFishIntegration = true;
     settings = {
+      font-family = "Monocraft";
+      font-size = 12;
       theme = "Everforest Dark Hard";
-      background-opacity = "0.95";
+      config-file = "?theme.conf";
+      background-opacity = "0.85";
     };
   };
 }

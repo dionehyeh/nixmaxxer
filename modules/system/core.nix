@@ -3,7 +3,6 @@
 {
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
-  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   nix.settings.experimental-features = [
     "nix-command"
@@ -11,7 +10,7 @@
   ];
 
   nixpkgs.config.allowUnfree = true;
-
+  programs.nix-ld.enable = true;
   time.timeZone = "Asia/Kolkata";
 
   i18n.defaultLocale = "en_IN";
